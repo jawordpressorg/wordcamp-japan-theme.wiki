@@ -6,6 +6,29 @@ https://japan.wordcamp.org/
 ## TOPページ ワイヤーフレーム案
 ![TOPページ ワイヤーフレーム](https://japan.wordcamp.org/files/2017/09/WCJ-top170625.png)
 
+## サイトツリー案
+
+- ホーム
+- ブログ
+- WordCampって何？
+    - WordCampについて
+　  (ローカルコミュニティとの違い)
+    - WordPressについて
+    - 初めてのGPL
+- WordCampを開催するには
+    - 主催者の心構え
+    - WordPressを代表する
+- WordCamp運営者向け情報
+    - WordCamp Organizer Handbookを翻訳 + 日本での開催向けの情報
+- 過去の開催情報
+- よくある質問
+- お問い合わせ
+- 海外から参加したい方へ
+    - 日本での直近の開催情報
+    - 日本のWordCampに参加するフロー
+    - 過去の開催情報
+    - (日本のWordCampに参加したひとのコメント)
+
 
 
 
