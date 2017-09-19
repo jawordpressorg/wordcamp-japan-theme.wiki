@@ -31,3 +31,6 @@ https://japan.wordcamp.org/
 
 ## 翻訳状況
 [進捗 Google Doc スプレッドシート](https://docs.google.com/spreadsheets/d/1q_d9JIpaXPhqvNBZIdHOmFsMUFIXHd3NqRu2wLgbFXM/edit#gid=0)
+
+## ミーティングスケジュール
+各月第2第4木曜日に　WordSlack の #wordcamp-ja-meta チャンネルにて
