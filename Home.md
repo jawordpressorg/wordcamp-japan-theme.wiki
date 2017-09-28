@@ -44,3 +44,10 @@ Twenty fifteen
 
 ## ミーティングスケジュール
 各月第2第4木曜日に　WordSlack の #wordcamp-ja-meta チャンネルにて
+
+## Contributors
+[@nukaga](https://github.com/nukaga)  
+[@gouten5010](https://github.com/gouten5010)  
+[@h2ham](https://github.com/h2ham)  
+[@foolsai](https://github.com/foolsai)  
+[@devdev40](https://github.com/devdev40)
