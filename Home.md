@@ -3,6 +3,12 @@
 ## URL
 https://japan.wordcamp.org/
 
+## Github
+テーマ
+https://github.com/jawordpressorg/wordcamp-japan-theme
+開発環境
+https://github.com/wcj-dev
+
 ## TOPページ ワイヤーフレーム案
 ![TOPページ ワイヤーフレーム](https://japan.wordcamp.org/files/2017/09/WCJ-top170625.png)
 
