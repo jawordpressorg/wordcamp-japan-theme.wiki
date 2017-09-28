@@ -46,9 +46,10 @@ Twenty fifteen
 各月第2第4木曜日に　WordSlack の #wordcamp-ja-meta チャンネルにて
 
 ## Contributors
-[@nukaga](https://github.com/nukaga)  
-[@gouten5010](https://github.com/gouten5010)  
-[@h2ham](https://github.com/h2ham)  
-[@chiilog](https://github.com/chiilog)  
-[@foolsai](https://github.com/foolsai)  
+ドキュメント [@nukaga](https://github.com/nukaga)  
+デザイン [@gouten5010](https://github.com/gouten5010)  
+CSS [@h2ham](https://github.com/h2ham)  
+CSS [@chiilog](https://github.com/chiilog)  
+環境構築 [@torounit](https://github.com/torounit)  
+ワイヤーフレーム [@foolsai](https://github.com/foolsai)  
 [@devdev40](https://github.com/devdev40)
