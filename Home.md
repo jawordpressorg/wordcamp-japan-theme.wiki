@@ -6,6 +6,7 @@ https://japan.wordcamp.org/
 ## Github
 テーマ
 https://github.com/jawordpressorg/wordcamp-japan-theme
+
 開発環境
 https://github.com/wcj-dev
 
@@ -34,6 +35,9 @@ https://github.com/wcj-dev
     - 日本のWordCampに参加するフロー
     - 過去の開催情報
     - (日本のWordCampに参加したひとのコメント)
+
+## 親テーマ
+Twenty fifteen
 
 ## 翻訳状況
 [進捗 Google Doc スプレッドシート](https://docs.google.com/spreadsheets/d/1q_d9JIpaXPhqvNBZIdHOmFsMUFIXHd3NqRu2wLgbFXM/edit#gid=0)
