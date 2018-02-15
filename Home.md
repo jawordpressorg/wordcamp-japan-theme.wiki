@@ -41,7 +41,7 @@ https://github.com/wcj-dev
     - (日本のWordCampに参加したひとのコメント)
 
 ## 親テーマ
-Twenty fifteen
+Twenty Seventeen
 
 ## 翻訳状況
 [進捗 Google Doc スプレッドシート](https://docs.google.com/spreadsheets/d/1q_d9JIpaXPhqvNBZIdHOmFsMUFIXHd3NqRu2wLgbFXM/edit#gid=0)
